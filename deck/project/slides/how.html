@@ -1,0 +1,28 @@
+<section id="how">
+<h2>Three documents go in, a fix-list comes out, and a person decides</h2>
+<div class="main">
+<div>
+<div class="dia">
+<div class="dcol">
+<p class="chip">Policy wording</p>
+<p class="chip">Hospital bill</p>
+<p class="chip">Discharge summary</p>
+</div>
+<x-shape kind="arrow-right" class="darrow"></x-shape>
+<div class="core">
+<p class="corehd">ClaimReady</p>
+<div class="srow"><p class="snum">1</p><p class="stext"><b>Read.</b> Document AI pulls out the facts.</p></div>
+<div class="srow"><p class="snum">2</p><p class="stext"><b>Check.</b> Rules and policy search compare them.</p></div>
+<div class="srow"><p class="snum">3</p><p class="stext"><b>Flag.</b> Verdict, fix-list and payable estimate.</p></div>
+</div>
+<x-shape kind="arrow-right" class="darrow"></x-shape>
+<p class="dbox">Billing desk fixes and signs off</p>
+<x-shape kind="arrow-right" class="darrow"></x-shape>
+<p class="dbox dbox-out">Insurer, TPA or NHCX</p>
+</div>
+<p class="audit">Audit log: every check and every sign-off is recorded.</p>
+<p class="under">Under the hood: document AI (OCR plus a vision-language model), policy retrieval with an LLM, rules and a risk model. Rules come first. The model learns from pilot outcomes.</p>
+</div>
+</div>
+<aside>Walk left to right. Inputs: the policy wording, the hospital bill and the discharge summary. Read: document AI (OCR plus a vision-language model) turns scans and PDFs into structured data. Check: a rules engine and policy retrieval with an LLM compare the bill against the policy and the clinical documents. Flag: the desk gets a verdict, a fix-list and an estimated payable amount. The desk fixes what is wrong, signs off, and submits through the usual route, whether that is the insurer or TPA portal or NHCX. The dashed box is outside our product. Honest point on the model: we start with rules because we have no outcome data yet. The risk model only improves once pilot hospitals share real approvals and rejections, so we do not claim a trained model today.</aside>
+</section>

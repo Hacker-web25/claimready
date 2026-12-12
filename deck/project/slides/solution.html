@@ -1,0 +1,22 @@
+<section id="solution">
+<div class="main top">
+<div class="col">
+<h2 style="width:640px">ClaimReady marks up the claim at the desk, before the insurer sees it</h2>
+<p class="stmt"><b>Reads</b> the policy wording, the bill and the discharge summary.</p>
+<p class="stmt"><b>Flags</b> missing documents and policy mismatches, and estimates what will be paid.</p>
+<p class="stmt"><b>Never writes</b> the claim. A person signs off and every check is logged.</p>
+</div>
+<div class="mockc">
+<div class="mock">
+<div class="mhead"><p class="mtitle">Claim check</p><p class="mtag">Synthetic example</p></div>
+<div class="verdict"><p class="pill">Go</p><p class="pill pill-on">Fix 3 items</p><p class="pill">Risk</p></div>
+<div class="finding"><p class="fnum">1</p><div><p class="ftitle">Diagnosis missing from discharge summary</p><p class="fdetail">Insurers commonly reject claims without it</p></div></div>
+<div class="finding"><p class="fnum">2</p><div><p class="ftitle">Room rent above the policy cap</p><p class="fdetail">₹6,000 a day billed, cap ₹4,000. ₹8,000 not payable</p></div></div>
+<div class="finding"><p class="fnum">3</p><div><p class="ftitle">Consumables listed as non-payable</p><p class="fdetail">₹8,400 billed, excluded by the policy</p></div></div>
+<div class="mfoot"><p class="mlabel">Estimated payable, of ₹1,18,400 billed</p><p class="mamount">₹1,02,000</p></div>
+</div>
+<p class="mcap">Illustrative mock-up with made-up figures.</p>
+</div>
+</div>
+<aside>This is the product at the hospital billing desk, before the claim goes to the insurer or TPA. The inputs are the policy wording, the hospital bill and the discharge summary. The output is a go, fix or risk verdict, a list of what to fix, and an estimated payable amount. The screen is an illustration with made-up figures: a bill of ₹1,18,400, with ₹8,000 of room rent above the cap and ₹8,400 of consumables not payable, leaves ₹1,02,000 payable. The diagnosis gap does not change the amount but is a common reason for rejection, so it is flagged. The guardrail matters because a judge will ask about upcoding, meaning a tool that helps hospitals get claims through. ClaimReady only points out what is missing or does not match the policy. It never suggests what to write, a human signs off, and every check is logged so an insurer can audit it.</aside>
+</section>
