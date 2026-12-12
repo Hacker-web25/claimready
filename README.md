@@ -15,6 +15,10 @@ Open a discharge, run the check, and ClaimReady reads three documents (policy, h
 
 A person always signs off. The tool never writes to the claim.
 
+The interface is a dark console. Running a check sweeps a beam down the document and lights the
+flagged lines as it passes, then builds the result. Every animation is switched off under
+`prefers-reduced-motion`.
+
 ## How it decides
 
 Rules first, model second.
@@ -29,7 +33,7 @@ Rules in the engine: names and dates agree across documents, age against date of
 
 No build step. Open `app/index.html` in a browser.
 
-- Fonts load from Google Fonts. Without a network the app falls back to system fonts.
+- Fonts load from Google Fonts (Sora, Manrope, JetBrains Mono). Without a network the app falls back to system fonts.
 - **Read with AI** and **Download fix-list** only appear inside the Claude artifact runtime. Everywhere else they are hidden and the rest works.
 
 Tests (Node, no dependencies):
